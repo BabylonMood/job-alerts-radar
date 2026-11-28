@@ -1,5 +1,18 @@
 [
   {
+    "id": "8eba0064c01c0cde",
+    "title": "Marketing Coordinator",
+    "company": "Virtustant",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4494209383/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-11-28T17:51:07.608882+00:00",
+    "snippet": "Marketing Coordinator · Virtustant · Argentina",
+    "status": "new"
+  },
+  {
     "id": "1ab0e33d17569073",
     "title": "PROJECT MANAGER / MARKETING BTL",
     "company": "ONE SHOT MEXICO",
@@ -1159,19 +1172,6 @@
     ],
     "found_at": "2026-10-29T19:03:42.165178+00:00",
     "snippet": "Marketing Operations & Project Manager | AI & Automation. · Speedrack West · Argentina",
-    "status": "new"
-  },
-  {
-    "id": "edb7eaf71fed59a4",
-    "title": "Marketing & Sales Operations Coordinator",
-    "company": "InsideOut",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4481884774/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-10-29T13:25:11.586195+00:00",
-    "snippet": "Marketing & Sales Operations Coordinator · InsideOut · América Latina",
     "status": "new"
   }
 ]
