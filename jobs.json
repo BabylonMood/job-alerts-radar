@@ -1,5 +1,18 @@
 [
   {
+    "id": "2b7110a495523243",
+    "title": "Project Manager",
+    "company": "Monks",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4495580169/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-11-28T23:03:26.491706+00:00",
+    "snippet": "Project Manager · Monks · Ciudad de México, CMX",
+    "status": "new"
+  },
+  {
     "id": "8eba0064c01c0cde",
     "title": "Marketing Coordinator",
     "company": "Virtustant",
@@ -1157,21 +1170,6 @@
     ],
     "found_at": "2026-10-29T23:25:52.175979+00:00",
     "snippet": "Project Manager · Nub8 LATAM · Montevideo, Uruguay",
-    "status": "new"
-  },
-  {
-    "id": "898d39fc356f7399",
-    "title": "Marketing Operations & Project Manager | AI & Automation.",
-    "company": "Speedrack West",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4484469153/",
-    "matched_keywords": [
-      "project manager",
-      "marketing",
-      "automation"
-    ],
-    "found_at": "2026-10-29T19:03:42.165178+00:00",
-    "snippet": "Marketing Operations & Project Manager | AI & Automation. · Speedrack West · Argentina",
     "status": "new"
   }
 ]
