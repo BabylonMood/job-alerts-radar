@@ -1,5 +1,44 @@
 [
   {
+    "id": "22d134ad5a6e3a4f",
+    "title": "Responsable de Marketing",
+    "company": "Universia Argentina",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4462438551/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-01T03:19:54.791463+00:00",
+    "snippet": "Responsable de Marketing · Universia Argentina · Río Tercero",
+    "status": "new"
+  },
+  {
+    "id": "18f6d5ebe1ca9b98",
+    "title": "Project Coordinator – Marketing Agency",
+    "company": "Virtustant",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4494290419/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-01T03:19:56.389699+00:00",
+    "snippet": "Project Coordinator – Marketing Agency · Virtustant · Argentina",
+    "status": "new"
+  },
+  {
+    "id": "d654821bdc70171d",
+    "title": "Data Analyst Junior",
+    "company": "EY",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4385638020/",
+    "matched_keywords": [
+      "junior"
+    ],
+    "found_at": "2026-12-01T03:19:57.184130+00:00",
+    "snippet": "Data Analyst Junior · EY · Paraguay",
+    "status": "new"
+  },
+  {
     "id": "0bbe5b1481458632",
     "title": "Project Manager (Inglés Bilingüe) – Remoto",
     "company": "Marketers by Adlatina",
@@ -998,32 +1037,6 @@
     ],
     "found_at": "2026-11-01T16:13:39.650920+00:00",
     "snippet": "E-commerce Project Manager | Remote | Hoski · Höski · México",
-    "status": "new"
-  },
-  {
-    "id": "56a130ae908bc0c2",
-    "title": "Associate Director, Marketing Program Management",
-    "company": "Novartis México",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483469814/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-10-31T23:30:08.692114+00:00",
-    "snippet": "Associate Director, Marketing Program Management · Novartis México · Álvaro Obregón, CMX",
-    "status": "new"
-  },
-  {
-    "id": "7e98d1ab6c346a6b",
-    "title": "Analista Jr de Marketing",
-    "company": "Enta Consulting",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483495096/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-10-31T16:27:15.395539+00:00",
-    "snippet": "Analista Jr de Marketing · Enta Consulting · Buenos Aires",
     "status": "new"
   }
 ]
