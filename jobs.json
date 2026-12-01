@@ -1,5 +1,31 @@
 [
   {
+    "id": "0e08bf540d4fcd9b",
+    "title": "Senior ICF Project Manager",
+    "company": "Thermo Fisher Scientific",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4494554628/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-01T21:40:33.237376+00:00",
+    "snippet": "Senior ICF Project Manager · Thermo Fisher Scientific · Argentina",
+    "status": "new"
+  },
+  {
+    "id": "b3d679628893968e",
+    "title": "Creative Project Manager",
+    "company": "Designity",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4494558542/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-01T21:40:33.671232+00:00",
+    "snippet": "Creative Project Manager · Designity · América Latina",
+    "status": "new"
+  },
+  {
     "id": "22d134ad5a6e3a4f",
     "title": "Responsable de Marketing",
     "company": "Universia Argentina",
@@ -1011,32 +1037,6 @@
     ],
     "found_at": "2026-11-02T22:05:32.623700+00:00",
     "snippet": "Project Manager - proyectos de Asesoría Técnica · Enertis Applus+ · Bogotá",
-    "status": "new"
-  },
-  {
-    "id": "84f0155f1bec4285",
-    "title": "Operations Manager",
-    "company": "JPMorganChase",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4478014670/",
-    "matched_keywords": [
-      "pmo"
-    ],
-    "found_at": "2026-11-01T20:39:11.983163+00:00",
-    "snippet": "Operations Manager · JPMorganChase · Buenos Aires y alrededores",
-    "status": "new"
-  },
-  {
-    "id": "3431182759e88f7d",
-    "title": "E-commerce Project Manager | Remote | Hoski",
-    "company": "Höski",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483499566/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-11-01T16:13:39.650920+00:00",
-    "snippet": "E-commerce Project Manager | Remote | Hoski · Höski · México",
     "status": "new"
   }
 ]
