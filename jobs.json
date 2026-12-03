@@ -1,5 +1,31 @@
 [
   {
+    "id": "8649173784046f61",
+    "title": "Director PMO",
+    "company": "Thomas Processing & Systems",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4496766238/",
+    "matched_keywords": [
+      "pmo"
+    ],
+    "found_at": "2026-12-03T18:55:34.656559+00:00",
+    "snippet": "Director PMO · Thomas Processing & Systems · Bogotá",
+    "status": "new"
+  },
+  {
+    "id": "b2d1a70208523b93",
+    "title": "Marketing Content Assistant",
+    "company": "Autrab",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4496924068/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-03T18:55:36.162002+00:00",
+    "snippet": "Marketing Content Assistant · Autrab · Distrito Nacional, República Dominicana",
+    "status": "new"
+  },
+  {
     "id": "3f1b8a7d2aa3007d",
     "title": "Trainee de Analista de datos",
     "company": "Turing",
@@ -1011,45 +1037,6 @@
     ],
     "found_at": "2026-11-03T23:45:04.460193+00:00",
     "snippet": "Hay nuevos empleos para tu alerta inmediata Marketing ¡Aprovechá y postulate antes que nadie! Nuevo Recién publicado Confidencial Responsable de Marketing Capital Federal, Buenos Aires Full-time Remoto Apto discapacidad Postulación rápida ¿Querés dejar de recibir este email? Gestioná tu alerta Recor",
-    "status": "new"
-  },
-  {
-    "id": "7660d92c08d64e86",
-    "title": "Project Manager",
-    "company": "Jobgether",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4485472209/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-11-03T18:31:47.408379+00:00",
-    "snippet": "Project Manager · Jobgether · España",
-    "status": "new"
-  },
-  {
-    "id": "a0d9580ef9f9b388",
-    "title": "Project Manager – Video Agency",
-    "company": "Virtustant",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483985727/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-11-02T22:05:31.560949+00:00",
-    "snippet": "Project Manager – Video Agency · Virtustant · Argentina",
-    "status": "new"
-  },
-  {
-    "id": "4b1b9646e585ec0d",
-    "title": "Project Manager - proyectos de Asesoría Técnica",
-    "company": "Enertis Applus+",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4429896872/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-11-02T22:05:32.623700+00:00",
-    "snippet": "Project Manager - proyectos de Asesoría Técnica · Enertis Applus+ · Bogotá",
     "status": "new"
   }
 ]
