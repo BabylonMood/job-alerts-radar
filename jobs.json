@@ -1,5 +1,33 @@
 [
   {
+    "id": "ff5bd051c08ec256",
+    "title": "Marketing Project Manager",
+    "company": "Monotech Gaming",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4498137757/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-05T09:25:29.527739+00:00",
+    "snippet": "Marketing Project Manager · Monotech Gaming · Argentina",
+    "status": "new"
+  },
+  {
+    "id": "15ed3cc6a0f874e1",
+    "title": "Hola, Iara",
+    "company": "Careers at Scale Up Staffing está contratando para un puesto de Marketing Assistant. Te lo enviamos",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4495443211/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-05T09:25:30.729985+00:00",
+    "snippet": "Hola, Iara: · Careers at Scale Up Staffing está contratando para un puesto de Marketing Assistant. Te lo enviamos a partir de tu alerta de «marketing». · Marketing Assistant",
+    "status": "new"
+  },
+  {
     "id": "d89cfcb0fa364eea",
     "title": "Marketing Project Manager",
     "company": "PriceSmart",
@@ -934,19 +962,6 @@
     ],
     "found_at": "2026-11-05T15:39:53.448231+00:00",
     "snippet": "Operations Project Manager, Strategy & Ops, SMM · Novartis ACC · Argentina",
-    "status": "new"
-  },
-  {
-    "id": "1cb30231850229cb",
-    "title": "Operations Manager",
-    "company": "Formulated Automation",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4486056696/",
-    "matched_keywords": [
-      "automation"
-    ],
-    "found_at": "2026-11-05T07:05:30.899775+00:00",
-    "snippet": "Operations Manager · Formulated Automation · Córdoba",
     "status": "new"
   }
 ]
