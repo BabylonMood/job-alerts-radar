@@ -1,5 +1,34 @@
 [
   {
+    "id": "e9e5d4a849ce9077",
+    "title": "Hola, Iara",
+    "company": "Monotech Gaming está contratando para un puesto de Marketing Project Manager. Te lo enviamos a parti",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4498137757/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-05T18:15:26.830835+00:00",
+    "snippet": "Hola, Iara: · Monotech Gaming está contratando para un puesto de Marketing Project Manager. Te lo enviamos a partir de tu alerta de «Responsable de proyectos y operaciones». · Marketing Project Manager",
+    "status": "new"
+  },
+  {
+    "id": "bc29756584db2340",
+    "title": "Hola, Iara",
+    "company": "HowTo está contratando para un puesto de Project Manager. Te lo enviamos a partir de tu alerta de «G",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4498277275/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-05T18:15:27.773014+00:00",
+    "snippet": "Hola, Iara: · HowTo está contratando para un puesto de Project Manager. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing». · Project Manager",
+    "status": "new"
+  },
+  {
     "id": "ff5bd051c08ec256",
     "title": "Marketing Project Manager",
     "company": "Monotech Gaming",
@@ -949,19 +978,6 @@
     ],
     "found_at": "2026-11-05T21:39:12.145598+00:00",
     "snippet": "JUNIOR DIGITAL MARKETING SPECIALIST · Evaluar · Buenos Aires y alrededores",
-    "status": "new"
-  },
-  {
-    "id": "e2a82604865a0599",
-    "title": "Operations Project Manager, Strategy & Ops, SMM",
-    "company": "Novartis ACC",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4485031808/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-11-05T15:39:53.448231+00:00",
-    "snippet": "Operations Project Manager, Strategy & Ops, SMM · Novartis ACC · Argentina",
     "status": "new"
   }
 ]
