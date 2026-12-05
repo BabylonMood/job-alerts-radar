@@ -1,5 +1,20 @@
 [
   {
+    "id": "d89cfcb0fa364eea",
+    "title": "Marketing Project Manager",
+    "company": "PriceSmart",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4495723898/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-05T01:26:38.840913+00:00",
+    "snippet": "Marketing Project Manager · PriceSmart · Bogotá",
+    "status": "new"
+  },
+  {
     "id": "d6266bfd9058f24a",
     "title": "Digital Marketing & Research Manager - Marketing",
     "company": "Chase Winters Worldwide",
@@ -932,33 +947,6 @@
     ],
     "found_at": "2026-11-05T07:05:30.899775+00:00",
     "snippet": "Operations Manager · Formulated Automation · Córdoba",
-    "status": "new"
-  },
-  {
-    "id": "0750adc21ba28ca7",
-    "title": "Marketing Trainee",
-    "company": "Nestlé",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4487032071/",
-    "matched_keywords": [
-      "marketing",
-      "trainee"
-    ],
-    "found_at": "2026-11-05T00:10:51.189184+00:00",
-    "snippet": "Marketing Trainee · Nestlé · Heredia",
-    "status": "new"
-  },
-  {
-    "id": "9747410283c37e59",
-    "title": "Responsable de marketing",
-    "company": "Pronto Pago S.A.",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4484686871/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-11-04T18:59:09.362965+00:00",
-    "snippet": "Responsable de marketing · Pronto Pago S.A. · Junín",
     "status": "new"
   }
 ]
